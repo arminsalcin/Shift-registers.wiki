@@ -1,1 +1,1 @@
-Welcome to the Shift-registers wiki!
+1. Welcome to the Shift-registers wiki!
